@@ -77,7 +77,7 @@ After you install the SDK:
 
 On Windows, if you see a long path error, enable the Windows long paths feature or add the prefix `\\?\` to the file path. For example, `D:\abc.txt` becomes `\\?\D:\abc.txt`.
 
-## Command reference
+## Compilation Workflow
 
 Every task uses the same command with options that select the model, the input data, the board and the number formats. The command is `gpxCLITool.exe` on Windows and `gpxCLITool` on Linux. Use `\` as the path separator on Windows and `/` on Linux.
 
@@ -292,3 +292,13 @@ The largest input image depends on the free heap space in SRAM. A convolution or
 - Skip connections work only with TFLite int8 models in ARM On mode.
 - In ARM Off mode, a model cannot use both Sigmoid and Tanh, and `PackerOut` is not supported.
 - LSTM cannot be the last layer of a model.
+
+## Release Notes
+
+| Feature                                  | Release Date |
+|------------------------------------------|--------------|
+| GAP & Latency Reduction                  | 22 Dec 2026  |
+| TanH Support in ArmOff                   | 8 Dec 2026   |
+| ReLU & Sigmoid Support in ArmOff         | 11 Nov 2026  |
+| LSTM, BN, Conv1D Accuracy Increase Patch | 3 Nov 2026   |
+| Linux Support                            | 23 Oct 2026  |
