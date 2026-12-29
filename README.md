@@ -17,12 +17,12 @@ The AI compiler that converts trained models so they run on the GPx10Pro.
 ## Documentation
 | Topic | Page |
 |---|---|
-| Introduction | [docs/introduction.md](docs/introduction.md) |
-| System requirements | [docs/system-requirements.md](docs/system-requirements.md) |
-| Installation | [docs/installation.md](docs/installation.md) |
+| Introduction | [docs/GPX10Pro-Compiler-Guide.md](docs/GPX10Pro-Compiler-Guide.md#compiler-introduction) |
+| System requirements | [docs/GPX10Pro-Compiler-Guide.md](docs/GPX10Pro-Compiler-Guide.md#system-requirements) |
+| Installation | [docs/GPX10Pro-Compiler-Guide.md](docs/GPX10Pro-Compiler-Guide.md#installation) |
 | Model conversion | [docs/model-conversion.md](docs/model-conversion.md) |
 | Compilation workflow | [docs/compilation-workflow.md](docs/compilation-workflow.md) |
-| Command reference | [docs/command-reference.md](docs/command-reference.md) |
-| Compatibility | [docs/compatibility.md](docs/compatibility.md) |
+| Command reference | [docs/GPX10Pro-Compiler-Guide.md](docs/GPX10Pro-Compiler-Guide.md#command-reference) |
+| Compatibility | [docs/GPX10Pro-Compiler-Guide.md](docs/GPX10Pro-Compiler-Guide.md#compatibility) |
 | Downloads | [docs/downloads.md](docs/downloads.md) |
 | Release notes | [docs/release-notes.md](docs/release-notes.md) |
