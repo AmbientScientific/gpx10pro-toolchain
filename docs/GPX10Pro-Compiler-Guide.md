@@ -101,7 +101,7 @@ To show the help in your terminal, run the command with `--help`. The table belo
 | `-i`, `--input` | Path to the comma-separated input text file. | Per model | – | Yes |
 | `-m`, `--model` | Path to the input model. | Per model | – | Yes |
 | `-o`, `--opm` | OPM width (`8`, `16` or `32`): the integer bit width used for inputs. Use `16` with ArmShift. PackerOut needs `32`. | Shared | `32` | No |
-| `-s`, `--sa` | Shift algorithm (`ArmShift` or `PackerOut`). Use `PackerOut` for `.h5` LSTM models and `ArmShift` for all other models, including TFLite LSTM models. | Per model | `ArmShift` | With several models |
+| `-s`, `--sa` | Shift algorithm (`ArmShift` or `PackerOut`). Use `PackerOut` for `.h5` LSTM models and `ArmShift` for all other models, including TFLite LSTM models, ARM Off uses `MX8Shift`. | Per model | `ArmShift` | With several models |
 | `-p`, `--up` | UART port number. On Windows, the COM port number: `3` for `COM3`. On Linux, the USB serial number: `0` for `/dev/ttyUSB0`. | Shared | – | Yes |
 | `-w`, `--wtm` | WTM width (`8` or `16`): the integer bit width used for weights. Use `8`. Use `16` only for `.h5` models whose weights do not fit in 8 bits. | Shared | `16` | No |
 | `-v`, `--version` | Show the tool version. | – | – | No |
@@ -231,7 +231,7 @@ It also uses `tf2onnx` 1.18.0, from the wheel in the SDK: `generic-compiler/BIN/
 | Other `.h5` models | `ArmShift` | `16` | `16`  |
 | All other models | `ArmShift` | `16` | `16`  |
 
-ARM Off mode does not support `PackerOut`. Use `ArmShift`.
+ARM Off mode does not support `PackerOut` or `ArmShift`. Use `MX8Shift`.
 
 ### Layers and features in ARM On mode
 
